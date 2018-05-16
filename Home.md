@@ -1,24 +1,46 @@
-Welcome to the myApp1 wiki!
->
-Thank you for your time today. As a part of coaching and mentoring purposes, I would like to gather some feedback about the session, so that we can help our crew members to grow and learn. Please provide your honest feedback by answering following questions. 
+# DevOps Engineer - Levels
+The purpose of this page is to identify expectations from different levels of roles in DevOps engineering space. This will help employees, who want to get to the next level from where they are, to identify and fill the gaps. This should cover technical and soft skills.  
 
-* Did you get satisfactory answers to all your questions? (yes/no)
+## O/S
+* **Scripting**
+* **Automation** 
 
-* Do you feel confident to build your own pipeline following the knowledge you gathered during the session? (yes/no)
+## Programming
+* **Testing**
+* **Tool-making**
 
-```asdfasdf a
+## Cloud 
+* **Vendor knowledge**
+* **Patterns**
 
-asdfasd
+## Concepts 
+* **SDLC**
+* **CI/CD (Release chain)**
+* **Observability (logs vs metric vs etc.)**
+* **Agile**
+* **Infrastructure as code**
+* **Troubleshooting**
 
-asdfa sdfasdf
+## Security 
+* **Hardening**
+* **Audits**
+* **Legality**
 
-```
-* How would you rate the content presented during the session? (0 to 5)
 
-* Please rate the presnenter's depth of knowledge about the topic. (0 to 5)
 
-* How likely are you to recommend the presenter to your colleauges? (0 to 5)
+### Different levels we want to cover
 
-* Would like to make any additional comments about the delivery of the session? 
+Level | Breakdown
+------------ | -------------
+ FOUNDATION | ??? 
+ MID-LEVEL | ??? 
+ SENIOR | ??? 
+ PRINCIPAL  | ??? 
 
-[Link 1](https://github.com/utkarshdoshi/myApp1/wiki/Don't-Panic-Wiki)
+# Things we might wanna assess
+1. Script a complex interaction
+1. Script against APIs
+1. Why is unit testing important?
+1. What are the other kinds of tests?
+1. Build out a network layer on a vendor platform
+1. Solve ??
