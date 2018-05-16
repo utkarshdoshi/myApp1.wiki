@@ -30,12 +30,12 @@ The purpose of this page is to identify expectations from different levels of ro
 
 ### Different levels we want to cover
 
-Level | Breakdown
------------- | -------------
- FOUNDATION | ??? 
- MID-LEVEL | ??? 
- SENIOR | ??? 
- PRINCIPAL  | ??? 
+Level | O/S | Programming | Cloud | General Concepts | Security 
+------------ | ------------- | ------------- | ------------- | ------------- | -------------
+ FOUNDATION |   
+ MID-LEVEL | 
+ SENIOR | 
+ PRINCIPAL  | 
 
 # Things we might wanna assess
 1. Script a complex interaction
